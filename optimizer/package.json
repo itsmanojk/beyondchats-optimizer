@@ -1,0 +1,29 @@
+{
+  "name": "beyondchats-optimizer-backend",
+  "version": "1.0.0",
+  "description": "Laravel backend for BeyondChats content optimizer",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": [
+    "seo",
+    "content-optimization",
+    "llm",
+    "nodejs"
+  ],
+  "author": "Manoj Kumar",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "openai": "^4.0.0",
+    "cheerio": "^1.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
